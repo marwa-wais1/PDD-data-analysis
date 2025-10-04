@@ -1,0 +1,14 @@
+geopandas==1.0.1
+imblearn==0.0
+ipykernel==6.29.5
+Jinja2==3.1.5
+matplotlib==3.10.0
+nbformat==5.10.4
+numpy==2.2.2
+openpyxl==3.1.5
+pandas==2.2.3
+plotly==5.24.1
+scikit-learn==1.6.1
+seaborn==0.13.2
+xlrd==2.0.1
+ipywidgets==8.1.5
